@@ -1,21 +1,16 @@
-Here’s style.css. If yours is already uploaded, you can just move it like index.html instead. Otherwise copy this into a new file named public/style.css:
 
-/* =========================================================
-   STYLE.CSS — Portfolio theme (modern dark)
-   Tip: change the colors in :root below to restyle the whole site.
-   ========================================================= */
 
 /* ---------- 1. Color + font variables ---------- */
 :root {
-    --bg: #0b1120;          /* page background (deep navy) */
-    --bg-card: #111a2e;     /* cards and boxes */
-    --border: #1f2a44;      /* thin borders */
-    --text: #e2e8f0;        /* main text */
-    --text-muted: #94a3b8;  /* secondary text */
-    --accent: #38bdf8;      /* highlight color (sky blue) */
+    --bg: #0b1120;
+    --bg-card: #111a2e;
+    --border: #1f2a44;
+    --text: #e2e8f0;
+    --text-muted: #94a3b8;
+    --accent: #38bdf8;
     --accent-dark: #0ea5e9;
-    --radius: 12px;         /* rounded corners */
-    --max-width: 1000px;    /* how wide the content gets */
+    --radius: 12px;
+    --max-width: 1000px;
     --font: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
 }
 
