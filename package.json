@@ -1,0 +1,17 @@
+{
+  "name": "andrew-cusi-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website built with HTML, CSS, JavaScript, Node.js and Express",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrew Cusi | Information Science Student</title>
+    <meta name="description" content="Portfolio of Andrew Cusi, Information Science student at the University of Maryland focused on databases, SQL, and full-stack web development.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== HEADER / NAVIGATION ===================== -->
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="#top" class="logo">AC<span class="accent">.</span></a>
+
+            <!-- Hamburger button: only visible on phones (see style.css) -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <!-- ===================== HERO (first thing recruiters see) ===================== -->
+        <section class="hero">
+            <div class="container">
+                <p class="eyebrow">Hi, my name is</p>
+                <h1>Andrew Cusi</h1>
+                <h2 class="tagline">I build databases and the web apps on top of them.</h2>
+                <p class="hero-text">
+                    I'm an <strong>Information Science</strong> student at the
+                    <strong>University of Maryland, College Park</strong>. I like taking messy data,
+                    giving it a clean structure in SQL, and building full-stack apps with
+                    JavaScript and Node.js that put it to use.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Projects</a>
+                    <a href="resume.pdf" class="btn btn-outline" target="_blank">View Resume</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== ABOUT ===================== -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">01.</span> About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <!-- TODO: make this sound like you! Add a hobby or what got you into tech. -->
+                        <p>
+                            I'm studying Information Science at UMD, where most of my work has been
+                            about data: cleaning it, designing relational databases around it, and
+                            writing queries that answer real questions. On one team project I helped
+                            turn a large, inconsistent campaign-finance dataset into a 7-table MySQL database.
+                        </p>
+                        <p>
+                            I also enjoy the other side of the stack. I've built REST APIs with
+                            <strong>Node.js</strong> and <strong>Express</strong>, connected them to
+                            <strong>Supabase</strong>, and deployed with <strong>Vercel</strong>.
+                            I'm looking for an internship where I can work with data and software
+                            on a real team.
+                        </p>
+                        <ul class="quick-facts">
+                            <li><span>🎓</span> B.S. Information Science, University of Maryland, expected May 2028</li>
+                            <li><span>📍</span> College Park, MD</li>
+                            <li><span>💼</span> Open to internships</li>
+                        </ul>
+                    </div>
+                    <!-- TODO: swap for <img src="photo.jpg" alt="Andrew Cusi"> when you have a headshot -->
+                    <div class="about-photo" aria-hidden="true">AC</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== PROJECTS ===================== -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">02.</span> Projects</h2>
+
+                <!-- script.js fills this in with data from the Node server (/api/projects).
+                     To add or edit a project, change data/projects.json. -->
+                <div class="project-grid" id="project-grid">
+                    <p class="loading">Loading projects...</p>
+                </div>
+
+                <!-- Latest GitHub repos. Hidden if GitHub can't be reached. -->
+                <div id="github-section" hidden>
+                    <h3 class="subheading">Latest on GitHub</h3>
+                    <ul class="repo-list" id="repo-list"></ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SKILLS ===================== -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">03.</span> Skills</h2>
+                <div class="skills-grid">
+
+                    <div class="skill-group">
+                        <h3>Data &amp; Databases</h3>
+                        <ul class="tags">
+                            <li>SQL</li><li>MySQL</li><li>Database Design</li><li>Normalization</li>
+                            <li>Data Modeling</li><li>Data Cleaning</li><li>Data Analysis</li><li>ER Diagrams</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Programming</h3>
+                        <ul class="tags">
+                            <li>Python</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Node.js</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Web &amp; APIs</h3>
+                        <ul class="tags">
+                            <li>Express.js</li><li>REST APIs</li><li>Fetch API</li><li>Supabase</li><li>Vercel</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Tools</h3>
+                        <ul class="tags">
+                            <li>Git &amp; GitHub</li><li>Excel</li><li>Google Sheets</li><li>XLOOKUP</li><li>VS Code</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CONTACT ===================== -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">04.</span> Contact</h2>
+                <p class="contact-text">
+                    I'm looking for internship opportunities. If you'd like to talk,
+                    send me an email and I'll get back to you.
+                </p>
+                <a href="mailto:acusi@terpmail.umd.edu" class="btn btn-primary">Email Me</a>
+
+                <ul class="social-links">
+                    <li><a href="mailto:acusi@terpmail.umd.edu">✉️ acusi@terpmail.umd.edu</a></li>
+                    <!-- TODO: replace with your real LinkedIn link -->
+                    <li><a href="https://www.linkedin.com/in/your-profile" target="_blank">💼 LinkedIn</a></li>
+                    <li><a href="https://github.com/acusi1" target="_blank">💻 GitHub</a></li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+        <p>Designed &amp; built by Andrew Cusi with HTML, CSS, JavaScript &amp; Node.js · © <span id="year"></span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

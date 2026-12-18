@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Campaign Finance Database",
+    "icon": "🗄️",
+    "description": "Worked on a team to turn a large, messy campaign-finance dataset into a normalized MySQL database with 7 related tables. Cleaned the data (duplicates, dates, city/state/ZIP), then wrote SQL queries and views to analyze donations, spending, and geographic trends.",
+    "tags": ["MySQL", "SQL", "Data Cleaning", "Database Design", "Excel"],
+    "link": "",
+    "linkText": ""
+  },
+  {
+    "title": "Customer Management System",
+    "icon": "🧾",
+    "description": "Full-stack web app for managing customer data. Built REST API endpoints in Node.js and Express backed by Supabase, pulled data from an external API, and loaded it into the frontend with the Fetch API. Deployed with Vercel and GitHub.",
+    "tags": ["JavaScript", "Node.js", "Express", "Supabase", "REST APIs", "Vercel"],
+    "link": "",
+    "linkText": ""
+  },
+  {
+    "title": "Text-Based Farming Simulation",
+    "icon": "🌾",
+    "description": "Team-built Python game where seasonal events change your farm's outcome. I implemented game-event logic with conditionals and set operations, using object-oriented, modular design.",
+    "tags": ["Python", "OOP", "Git & GitHub"],
+    "link": "https://github.com/Alan13790/INST326_2025_FALL",
+    "linkText": "Code on GitHub"
+  },
+  {
+    "title": "This Portfolio Website",
+    "icon": "🌐",
+    "description": "The site you're on. Frontend in HTML, CSS, and JavaScript; a small Node.js + Express server provides the project list through a JSON API, which the page loads with fetch().",
+    "tags": ["HTML", "CSS", "JavaScript", "Node.js", "Express"],
+    "link": "",
+    "linkText": ""
+  }
+]
